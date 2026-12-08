@@ -1,67 +1,195 @@
 # SAASFORGE v1
 
-![SAASFORGE logo](logo.png)
+<p align="center">
+  <img src="logo.png" alt="SAASFORGE logo" width="180" />
+</p>
 
-**Chaos to order, shown not said.** A production-ready SaaS motion graphics skill that teaches any AI agent or human editor to make professional product films: one protagonist object, one accent colour, kinetic type as caption, morph instead of cut, proof as UI state, spike-and-hold rhythm, quiet lockup.
+<h1 align="center">SAASFORGE</h1>
 
-A production-ready skill that teaches any AI agent (or human editor) to make
-professional SaaS explainer, launch, and product-demo films: chaos → order,
-shown not said.
+<p align="center">
+  <strong>Chaos to order. Shown, not said.</strong><br />
+  A production-minded motion-design system for SaaS films, product launches, and UI-led explainers.
+</p>
 
-Built from a frame-by-frame, millisecond-level study of 14 professional SaaS
-films (see `examples/14-film-analysis.md`) plus an expanded production
-playbook. Every timing number here was measured, not guessed (±1 frame).
+<p align="center">
+  <img alt="Version" src="https://img.shields.io/badge/version-1.0-fb7a18?style=flat-square" />
+  <img alt="License" src="https://img.shields.io/badge/license-MIT-ffc42b?style=flat-square" />
+  <img alt="Research" src="https://img.shields.io/badge/research-14%20films-222222?style=flat-square" />
+  <img alt="Focus" src="https://img.shields.io/badge/focus-motion%20%2B%20storytelling-222222?style=flat-square" />
+</p>
 
-## Who this is for
-- **AI agents** asked to edit a SaaS/product video (HyperFrames, GSAP, Remotion, After Effects).
-- **Human motion designers** who want the grammar, timing specs, and recipes.
-- **Founders/marketers** briefing an editor or an AI.
+---
 
-## Quickstart — AI agent
-1. Read `AGENTS.md` (or `CLAUDE.md`), then `SKILL.md` end to end.
-2. Fill `templates/brief.md` from the user's request. Mark unknowns; never invent features, metrics, logos, or UI states.
-3. Build the promise-to-proof map (`templates/promise-to-proof.md`).
-4. Write a beat sheet (`templates/beat-sheet.md`) using the pacing in `docs/04-story-pacing.md`.
-5. Animate with the millisecond specs in `docs/05-timing-easing-ms-specs.md` and code in `recipes/`.
-6. Sound: sparse premium SFX only (`docs/10-sound-design.md`, `tools/sfx-synthesis.md`).
-7. Run `templates/qc-checklist.md` frame by frame. Fix generic scenes; do not polish a scene that should be removed.
-8. Export ~-14 LUFS, true peak <= -1 dBTP. Never publish/upload without explicit approval.
+## What is SAASFORGE?
 
-## Quickstart — human
-Read `SKILL.md`, skim `examples/14-film-analysis.md` for the patterns, then
-use `docs/` as reference while storyboarding. `examples/fictional-film-breakdown.md`
-shows one complete film planned beat by beat.
+SAASFORGE is a creative and technical playbook that helps AI agents and human motion designers produce **premium, product-first SaaS videos**.
 
-## The seven laws
-1. One protagonist object narrates the film.
-2. One accent colour; everything else semantic.
-3. One complete user story beats a feature catalogue.
-4. Proof follows claim immediately, as a UI state.
-5. Morph before cut (0-5 hard cuts per film).
-6. Spike-and-hold rhythm; exits faster than entrances.
-7. Restraint wins. If removing an effect makes it clearer, remove it.
+It turns vague directions like "make it feel premium" or "show how our product saves time" into a repeatable production process: a clear story, deliberate visual grammar, frame-aware motion timing, believable interface demonstrations, purposeful sound, and a strict quality-control pass.
 
-## Structure map
-| Path | What |
+This is **not a video editor or a one-click template pack**. It is the system behind the decisions that make a product film feel intentional instead of looking like a collection of effects.
+
+**The central idea:** make the viewer feel the problem, watch the product change the situation, and see the promise proven on screen.
+
+## What you can make
+
+- SaaS explainers and product overview films
+- Product launches and feature announcements
+- UI walkthroughs and workflow demonstrations
+- Short-form product promos and social cuts
+- Brand-led motion identities and product teasers
+- Storyboards, beat sheets, animation plans, and production briefs
+
+Designed to guide work across tools and workflows such as **HyperFrames, GSAP, Remotion, and After Effects**. Implementation depends on the project and the available environment.
+
+## The SAASFORGE visual laws
+
+These are constraints, not optional decoration.
+
+| Law | What it means |
 |---|---|
-| `SKILL.md` | Main playbook (start here) |
-| `AGENTS.md` / `CLAUDE.md` | Instant instructions for AI agents |
-| `docs/01-15` | Deep chapters: laws, brief, colour, pacing, ms timing, grammar, transitions, camera, type, sound, UI truth, workflow, QC, formats, patterns |
-| `docs/storytelling-frameworks.md` etc. | Frameworks, troubleshooting, decision trees, per-phase checklists, A-Z glossary, FAQ |
-| `examples/` | 14-film analysis, beat sheet, promise-to-proof, fictional film breakdown |
-| `examples/film-breakdowns/` | Expanded frame-by-frame breakdown per film (14; beat ms timelines, techniques, colour, camera, type, transitions, steals; reference links only) |
-| `examples/case-studies/` | 3 fictional product films end-to-end (brief → beat sheet → scenes → QC) |
-| `tools/` | HyperFrames+GSAP setup, ffmpeg, frame analysis, reference download, SFX synthesis |
-| `recipes/` | Copy-paste GSAP snippets for every scene recipe |
-| `templates/` | Brief, beat sheet, promise-to-proof, QC, AI prompt, project structure |
-| `materials/` | Legal premium-materials guide + generated starter assets (CSS/SVG) |
+| **One protagonist** | One object, cursor, dot, file, or pill carries continuity through the film. |
+| **One accent** | A controlled accent colour creates identity. Other colours communicate meaning. |
+| **One complete story** | Show one user journey from problem to outcome instead of listing every feature. |
+| **Proof follows claim** | Every important promise is followed by a visible product or UI state. |
+| **Morph before cut** | Prefer shared-element continuity and transformations over disconnected transitions. |
+| **Spike and hold** | Motion creates energy, then gives the viewer time to understand. |
+| **Restraint wins** | Remove effects that compete with comprehension or product truth. |
 
-## Honest limits
-Timing measured ±1 frame; easing names are equivalents inferred from spacing
-and blur. Audio in references was loudness-measured only. Colours were read
-from compressed frames. 3D hero assets (glass phones, mascots, ribbons) need
-real 3D or good fakes; CSS/GSAP gets close, not identical.
+The decision order is simple:
+
+**Comprehension → product truth → continuity → timing and readability → brand → novelty → decoration.**
+
+## Quick start
+
+### For an AI agent
+
+Start with the repository's operating instructions. Do not jump straight into animation.
+
+1. Read [AGENTS.md](AGENTS.md) and [SKILL.md](SKILL.md).
+2. Read the measured timing reference in [docs/05-timing-easing-ms-specs.md](docs/05-timing-easing-ms-specs.md).
+3. Study [examples/14-film-analysis.md](examples/14-film-analysis.md) to understand the visual patterns behind the system.
+4. Complete [templates/brief.md](templates/brief.md). Mark missing information as unknown.
+5. Build the promise-to-proof map using [templates/promise-to-proof.md](templates/promise-to-proof.md).
+6. Write the beat sheet using [templates/beat-sheet.md](templates/beat-sheet.md).
+7. Choose implementation recipes from [recipes/](recipes/) and the relevant chapters in [docs/](docs/).
+8. Run the quality checks in [templates/qc-checklist.md](templates/qc-checklist.md).
+9. Prepare the export and request approval before publishing or sending anything.
+
+### For a human motion designer
+
+Read [SKILL.md](SKILL.md), review the 14-film research, then use the templates to plan a real project. Treat the timing values as measured starting points, not universal laws. Adjust for frame rate, scale, readability, and the actual footage or interface.
+
+## The production pipeline
+
+\`\`\`text
+Brief
+  ↓
+Promise → proof map
+  ↓
+Story + beat sheet
+  ↓
+Visual system
+  ↓
+Storyboard / animatic
+  ↓
+Animation + camera + typography
+  ↓
+Transitions + sound design
+  ↓
+Frame-by-frame QC
+  ↓
+Approved export
+\`\`\`
+
+Each stage has a purpose:
+
+- **Brief:** establish the audience, problem, promise, real product workflow, constraints, and deliverable.
+- **Promise → proof:** decide exactly what the viewer should believe and what on-screen evidence supports it.
+- **Story:** build one complete journey with a beginning, transformation, and payoff.
+- **Visual system:** define the protagonist, accent colour, typography, lighting, depth, and motion language.
+- **Animation:** make the product and its interface the heroes, not the effects.
+- **QC:** fix unclear storytelling before polishing small visual details.
+
+## What's inside
+
+| Path | Purpose |
+|---|---|
+| [SKILL.md](SKILL.md) | The expanded creative and technical playbook |
+| [AGENTS.md](AGENTS.md) | Operating contract and workflow for AI agents |
+| [CLAUDE.md](CLAUDE.md) | Claude entry point; directs agents to the main instructions |
+| [docs/](docs/) | Detailed chapters covering storytelling, timing, colour, transitions, camera, type, sound, UI truth, workflow, and QC |
+| [examples/](examples/) | Research, film analysis, beat sheets, and end-to-end fictional case studies |
+| [examples/film-breakdowns/](examples/film-breakdowns/) | Individual breakdowns of the 14 reference films |
+| [examples/case-studies/](examples/case-studies/) | Three fictional product-film case studies |
+| [recipes/](recipes/) | Reusable animation and implementation patterns |
+| [templates/](templates/) | Brief, promise-to-proof map, beat sheet, QC checklist, and project prompts |
+| [tools/](tools/) | Supporting production utilities and technical guides |
+| [materials/](materials/) | Premium-materials guidance and generated starter assets |
+
+## Measured motion reference
+
+The system is informed by frame-level analysis of **14 professional SaaS and product films**. The repository documents the observations, references, and limitations in [examples/14-film-analysis.md](examples/14-film-analysis.md).
+
+A few starting values from the timing reference:
+
+| Motion | Starting range |
+|---|---:|
+| First visual element | 33–200 ms |
+| Typing | 40–90 ms per character |
+| Headline word stagger | 150–300 ms |
+| Card stagger | 100–200 ms |
+| Entrance settle | 350–800 ms |
+| Exit | 50–250 ms |
+| Morph transition | 300–1,000 ms |
+| Cursor dwell | 200–500 ms |
+| Claim hold | 600–1,400 ms |
+| Logo hold | 1,500–5,000 ms |
+
+These are **reference ranges, not rigid presets**. The full table, easing guidance, and motion hierarchy are in [docs/05-timing-easing-ms-specs.md](docs/05-timing-easing-ms-specs.md).
+
+## Product truth is non-negotiable
+
+SAASFORGE is built around showing real value, not manufacturing the appearance of value.
+
+- Never invent product features, metrics, testimonials, customer logos, certifications, or interface states.
+- Treat supplied screenshots and recordings as the source of truth.
+- Mark illustrative data clearly when it could be mistaken for a real result.
+- Keep interface labels, hierarchy, and interaction logic believable.
+- Do not add decorative controls that imply functionality the product does not have.
+- Do not publish, upload, schedule, or send a deliverable without explicit approval.
+
+## Honest limitations
+
+The research is useful, but it is not magic:
+
+- Timing observations are measured to approximately ±1 frame in the analysed references.
+- Some easing curves are inferred from observed motion rather than original project files.
+- Audio analysis focuses on loudness; it does not establish the original sound-design workflow.
+- Colours and small interface details are estimated from compressed reference footage.
+- Complex 3D hero objects may require a real 3D workflow; CSS and GSAP can approximate some looks but will not reproduce every result.
+- Recipes are implementation guidance, not a guarantee of identical output across tools.
+
+Use the system as a disciplined starting point. Judge every result at its actual delivery size and frame rate.
+
+## Contributing
+
+Improvements are welcome when they make the system clearer, more accurate, or more useful in real production.
+
+- Keep guidance actionable and specific.
+- Separate measured observations from creative recommendations.
+- Include references when adding research-based claims.
+- Do not add invented product examples as if they were real case studies.
+- Preserve the product-truth and approval rules.
 
 ## License
-MIT — see `LICENSE`. Reference videos are linked, not included; rights stay
-with their owners. Learn the patterns, do not copy assets.
+
+Released under the [MIT License](LICENSE).
+
+Reference videos are linked for study and are not included in this repository. Their respective rights remain with their owners. Learn from the motion principles; do not copy protected assets, layouts, or creative work.
+
+---
+
+<p align="center">
+  <strong>SAASFORGE v1</strong><br />
+  Build the story. Prove the product. Forge the motion.
+</p>
