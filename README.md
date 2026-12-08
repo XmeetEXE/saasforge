@@ -1,7 +1,7 @@
 # SAASFORGE v1
 
 <p align="center">
-  <img src="logo.png" alt="SAASFORGE logo" width="180" />
+  <img src="logo.svg" alt="SAASFORGE logo" width="180" />
 </p>
 
 <h1 align="center">SAASFORGE</h1>
