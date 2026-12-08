@@ -193,3 +193,11 @@ Reference videos are linked for study and are not included in this repository. T
   <strong>SAASFORGE v1</strong><br />
   Build the story. Prove the product. Forge the motion.
 </p>
+
+## Binary asset pack (not in git)
+
+Backgrounds, overlays, UI-kit images, SFX audio, font files, demo films and
+the PNG logo are **not stored in this git repository** — only their generator
+scripts, licenses and documentation are. The full pack (~65 MB) is
+distributed as a release zip; see [ASSETS.md](ASSETS.md) for contents and
+how to rebuild everything locally from the included generators.
